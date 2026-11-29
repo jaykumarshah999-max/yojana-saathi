@@ -1,0 +1,174 @@
+{
+  "version": "1.0",
+  "categories": [
+    {
+      "id": "farmers",
+      "code": "FRM",
+      "icon": "🌾",
+      "en": "Farmers",
+      "hi": "किसान"
+    },
+    {
+      "id": "health",
+      "code": "HLT",
+      "icon": "🏥",
+      "en": "Health",
+      "hi": "स्वास्थ्य"
+    },
+    {
+      "id": "education",
+      "code": "EDU",
+      "icon": "🎓",
+      "en": "Education",
+      "hi": "शिक्षा"
+    },
+    {
+      "id": "women",
+      "code": "WOM",
+      "icon": "👩",
+      "en": "Women & Girls",
+      "hi": "महिला एवं बालिका"
+    },
+    {
+      "id": "housing",
+      "code": "HOU",
+      "icon": "🏠",
+      "en": "Housing",
+      "hi": "आवास"
+    },
+    {
+      "id": "pension",
+      "code": "PEN",
+      "icon": "👴",
+      "en": "Pension & Seniors",
+      "hi": "पेंशन एवं वरिष्ठ नागरिक"
+    },
+    {
+      "id": "jobs",
+      "code": "JOB",
+      "icon": "🛠️",
+      "en": "Jobs & Skills",
+      "hi": "रोज़गार एवं कौशल"
+    }
+  ],
+  "states": [],
+  "schemes": [
+  {
+    "scheme_id": "IN-FRM-001",
+
+    "name": {
+      "en": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+      "hi": "प्रधानमंत्री किसान सम्मान निधि (पीएम-किसान)"
+    },
+
+    "government_level": "central",
+    "state": null,
+    "category": "farmers",
+
+    "short_description": {
+      "en": "PM-KISAN is a Central Sector Scheme providing income support to eligible landholding farmer families through Direct Benefit Transfer.",
+      "hi": "पीएम-किसान एक केंद्रीय क्षेत्र की योजना है, जिसके अंतर्गत पात्र भूमिधारक किसान परिवारों को प्रत्यक्ष लाभ अंतरण के माध्यम से आर्थिक सहायता दी जाती है।"
+    },
+
+    "eligibility": {
+      "en": [
+        "The beneficiary must belong to a landholding farmer family with cultivable land recorded in the relevant State or UT land records.",
+        "The scheme defines a farmer family as husband, wife and minor children.",
+        "Institutional landholders are excluded.",
+        "Certain constitutional office holders, ministers, MPs, MLAs, MLCs, mayors and district panchayat chairpersons are excluded.",
+        "Serving or retired government employees and specified public-sector employees are generally excluded, subject to exceptions for MTS, Class IV and Group D employees.",
+        "Certain pensioners receiving a monthly pension of Rs. 10,000 or more are excluded, subject to specified exceptions.",
+        "Individuals who paid income tax in the last assessment year are excluded.",
+        "Practising registered professionals such as doctors, engineers, lawyers, chartered accountants and architects are excluded.",
+        "Land ownership eligibility is subject to the scheme's applicable cutoff date and guidelines."
+      ],
+      "hi": [
+        "लाभार्थी परिवार के पास संबंधित राज्य या केंद्र शासित प्रदेश के भूमि रिकॉर्ड में दर्ज कृषि योग्य भूमि होनी चाहिए।",
+        "योजना के अनुसार किसान परिवार में पति, पत्नी और नाबालिग बच्चे शामिल हैं।",
+        "संस्थागत भूमि धारक पात्र नहीं हैं।",
+        "कुछ संवैधानिक पदों के धारक, मंत्री, सांसद, विधायक, विधान परिषद सदस्य, महापौर और जिला पंचायत अध्यक्ष अपात्र हैं।",
+        "कुछ सरकारी और सार्वजनिक क्षेत्र के कर्मचारियों को योजना से बाहर रखा गया है। MTS, क्लास IV और ग्रुप D कर्मचारियों के लिए निर्धारित अपवाद हैं।",
+        "मासिक पेंशन 10,000 रुपये या अधिक पाने वाले कुछ पेंशनभोगी अपात्र हैं।",
+        "पिछले आकलन वर्ष में आयकर देने वाले व्यक्ति अपात्र हैं।",
+        "डॉक्टर, इंजीनियर, वकील, चार्टर्ड अकाउंटेंट और आर्किटेक्ट जैसे पंजीकृत और प्रैक्टिस करने वाले पेशेवर अपात्र हैं।",
+        "भूमि स्वामित्व की पात्रता योजना की लागू कटऑफ तिथि और दिशानिर्देशों के अधीन है।"
+      ]
+    },
+
+    "benefits": {
+      "en": [
+        "Financial assistance of Rs. 6,000 per year to eligible farmer families.",
+        "The amount is paid in three equal instalments of Rs. 2,000.",
+        "Payment is transferred directly to the beneficiary's bank account through DBT."
+      ],
+      "hi": [
+        "पात्र किसान परिवारों को प्रति वर्ष 6,000 रुपये की आर्थिक सहायता।",
+        "यह राशि 2,000 रुपये की तीन समान किस्तों में दी जाती है।",
+        "राशि DBT के माध्यम से लाभार्थी के बैंक खाते में सीधे भेजी जाती है।"
+      ]
+    },
+
+    "required_documents": {
+      "en": [],
+      "hi": []
+    },
+
+    "application_process": {
+  "en": [
+    "Visit the official PM-KISAN portal.",
+    "Open the New Farmer Registration facility.",
+    "Enter the required registration details and complete Aadhaar authentication.",
+    "The concerned State or UT government verifies eligible farmer families using applicable land records and scheme guidelines.",
+    "Registered beneficiaries must complete e-KYC to receive scheme benefits.",
+    "e-KYC options include OTP-based, biometric-based and face authentication."
+  ],
+  "hi": [
+    "आधिकारिक पीएम-किसान पोर्टल पर जाएँ।",
+    "नया किसान पंजीकरण विकल्प खोलें।",
+    "आवश्यक पंजीकरण जानकारी भरें और आधार प्रमाणीकरण पूरा करें।",
+    "संबंधित राज्य या केंद्र शासित प्रदेश सरकार भूमि रिकॉर्ड और योजना दिशानिर्देशों के आधार पर पात्र किसान परिवारों का सत्यापन करती है।",
+    "पंजीकृत लाभार्थियों को योजना का लाभ प्राप्त करने के लिए e-KYC पूरा करना अनिवार्य है।",
+    "e-KYC के विकल्पों में OTP, बायोमेट्रिक और फेस ऑथेंटिकेशन शामिल हैं।"
+  ]
+},
+
+    "official_website": "https://pmkisan.gov.in/",
+
+    "source_url": "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines%28English%29.pdf",
+
+    "last_verified": "2026-11-29",
+
+    "verification_status": "partially_verified",
+
+    "field_status": {
+      "name": "verified",
+      "short_description": "verified",
+      "eligibility": "verified",
+      "benefits": "verified",
+      "required_documents": "unverified",
+      "application_process": "verified",
+      "official_website": "verified"
+    },
+
+    "keywords": [
+      "PM KISAN",
+      "PMKISAN",
+      "PM Kisan Samman Nidhi",
+      "Farmer Scheme",
+      "Kisan Yojana",
+      "किसान योजना",
+      "पीएम किसान"
+    ],
+
+    "scheme_status": "active",
+
+    "extra_source_urls": [
+      "https://pmkisan.gov.in/",
+      "https://www.pmkisan.gov.in/RegistrationFormupdated.aspx",
+      "https://pmkisan.gov.in/Documents/FAQPMKISAN.pdf"
+    ],
+
+    "notes": "Partially verified. Required documents and complete application process have not yet been verified. Check current official guidelines and individual eligibility before applying."
+  }
+  ]
+}
